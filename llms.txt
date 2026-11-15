@@ -1,0 +1,20 @@
+# ZakZak
+> ZakZak (Arabic: زقزق) is a free offline family games app for iPhone (iOS 17+), in English and Arabic, by ZaPlatform (Egypt). 25 puzzle and logic games in one app. Free with ads; a one-time "Remove ads" purchase. No account.
+
+## Pages
+- [ZakZak (English)](https://zakzak.zaplatform.com/): games, features, price, FAQ, support
+- [زقزق بالعربية](https://zakzak.zaplatform.com/ar/): الصفحة العربية
+- [Privacy policy](https://zakzak.zaplatform.com/privacy/)
+- [سياسة الخصوصية](https://zakzak.zaplatform.com/ar/privacy/)
+- [Terms](https://zakzak.zaplatform.com/terms/)
+
+## Facts
+- Puzzles (12): Water Sort, Bolt Sort, Tap Match, Color Connect, Escape, Animal Stack, Multi-color Fill, Maze Paint, Pointers, Sand Fall, Color Blocks, Wooden Blocks
+- Logic & Numbers (13): Sudoku, Shikaku, Petdoku, Cross Sums, Matching Numbers, Number Connect, Number Merge, Number Slide, Sliding Puzzle, Minesweeper, Chess Puzzles, Memory, Sound Memory
+- Easy, Medium and Hard in every game, each with its own levels; tutorial on the first level; hints; level picker; favourites; daily game and streak
+- Plays offline: every game runs on the iPhone; only ads and the purchase need a connection
+- Kids mode: child-directed G-rated ads, no session replay
+- Language: English and Arabic
+- More games coming: word, card, board and quick arcade games
+- iPhone only (iOS 17 or later); Android planned
+- Contact: zaplatform@gmail.com
