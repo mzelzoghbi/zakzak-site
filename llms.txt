@@ -17,4 +17,5 @@
 - Language: English and Arabic
 - More games coming: word, card, board and quick arcade games
 - iPhone only (iOS 17 or later); Android planned
+- App Store: https://apps.apple.com/app/id6833986914
 - Contact: zaplatform@gmail.com
