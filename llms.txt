@@ -1,5 +1,5 @@
 # ZakZak
-> ZakZak (Arabic: زقزق) is a free offline family games app for iPhone (iOS 17+), in English and Arabic, by ZaPlatform (Egypt). 25 puzzle and logic games in one app. Free, with no ads and no purchases. No account.
+> ZakZak (Arabic: زقزق) is a free offline family games app for iPhone (iOS 17+), in English and Arabic, by ZaPlatform (Egypt). 56 games in one app: puzzles, logic, words, cards, board games and quick arcade. Free, with no ads and no purchases. No account.
 
 ## Pages
 - [ZakZak (English)](https://zakzak.zaplatform.com/): games, features, price, FAQ, support
@@ -11,11 +11,18 @@
 ## Facts
 - Puzzles (12): Water Sort, Bolt Sort, Tap Match, Color Connect, Escape, Animal Stack, Multi-color Fill, Maze Paint, Pointers, Sand Fall, Color Blocks, Wooden Blocks
 - Logic & Numbers (13): Sudoku, Shikaku, Petdoku, Cross Sums, Matching Numbers, Number Connect, Number Merge, Number Slide, Sliding Puzzle, Minesweeper, Chess Puzzles, Memory, Sound Memory
-- Easy, Medium and Hard in every game, each with its own levels; tutorial on the first level; hints; level picker; favourites; daily game and streak
-- Plays offline: every game runs on the iPhone
-- Kids mode: easier bots, bigger hints, no session replay
-- Language: English and Arabic
-- More games coming: word, card, board and quick arcade games
-- iPhone only (iOS 17 or later); Android planned
+- Word (4): Word Finder, Word Guess, Balloon Words, Guess the Person
+- Cards & Dice (6): Solitaire, Spider Solitaire, FreeCell, Hearts, Color Cards, Dice
+- Board (11): Chess, Ludo, Dominoes, Backgammon, Checkers, Reversi, 4 in a Row, Tic Tac Toe, Dots and Boxes, Mancala, Sea Battle
+- Quick arcade (10): Snakes, Ball Run in 3D, Tower, Fruit Merge, Pool, Soccer Pool, Ping Pong, Darts, Archery, Antistress
+- Five difficulty levels in most games: Easy, Medium, Hard, Extra Hard, Ultra Hard
+- Play the bot or pass the phone to a friend; up to 4 players
+- Daily game and streak, with an optional reminder at 7 pm; hints; favourites
+- Coins are earned by winning and buy extra hints; they can't be bought
+- Game Center leaderboards on iPhone (optional)
+- Plays offline: every game runs on the phone
+- Kids mode: games start on Easy, no session replay, no surveys
+- Language: English and Arabic; light and dark
+- iPhone (iOS 17 or later); Android (8.0 or later) coming soon to Google Play
 - App Store: https://apps.apple.com/app/id6833986914
 - Contact: zaplatform@gmail.com
